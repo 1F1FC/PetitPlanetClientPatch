@@ -1,0 +1,47 @@
+{
+  "format_version": 1,
+  "game": "星布谷地",
+  "version": "1.0.0",
+  "build": "CNRELWin1.0.0",
+  "created_at": "2026-12-04T07:09:51+08:00",
+  "source_client": "D:\\PetitPlanet Game",
+  "origin": "http://127.0.0.1:21011",
+  "payload_layout": "Client-relative paths at ZIP root",
+  "files": [
+    {
+      "path": "GameAssembly.dll",
+      "original_sha256": "bc5d46f0529ee7047328dcdb46a279bfe8342990a185554d011ef3c2a8120487",
+      "patched_sha256": "46b9a7819cb7b51f9b561feba3bc4bd2cb4eaf5eeadf684616bb286d347672a1",
+      "size": 355961632,
+      "role": "local_server_redirect"
+    },
+    {
+      "path": "PetitPlanet_Data/resources.assets",
+      "original_sha256": "e8d5a6418c75e08a16e18ec132cc61f2a36a9688b7d6d4ecb87c21b1b310b735",
+      "patched_sha256": "5f9976a5d2ec3c0af47abf06a730aeb05acb67755822b645d87a11004a22d274",
+      "size": 53637416,
+      "role": "local_server_redirect"
+    },
+    {
+      "path": "PetitPlanet_Data/StreamingAssets/MiHoYoSDKRes/PC/mihoyo_sdk_res",
+      "original_sha256": "37280d418e4d32ff68f66ff7cc20c8a0caa235e975c119fe556c8539a483b650",
+      "patched_sha256": "1ac0b675322b7e9cd76ce93e73245ef1f30a671aaebabecddf7cec4d68ad433d",
+      "size": 36080536,
+      "role": "local_server_redirect"
+    },
+    {
+      "path": "PetitPlanet_Data/sharedassets0.assets",
+      "original_sha256": "3e8641a95ffa1bf0407af782485c995aefb2384bbf05542fda454b359e7abfe3",
+      "patched_sha256": "532ada70ab09a4a0940667a970aed4061c700fa05889e805f23b5690b5115fba",
+      "size": 8396,
+      "role": "local_server_redirect"
+    },
+    {
+      "path": "PetitPlanet_Data/boot.config",
+      "original_sha256": "e0cd0ce12b90d3b537609c7c1e15e66ee25e83f3ea2755b2b511193025d83744",
+      "patched_sha256": "019b35758e785b8166c1edff44d91ecab0b3f65f3d0ea4eadec85b61a75cbd16",
+      "size": 209,
+      "role": "startup_logging"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+-r requirements.txt
+UnityPy==1.25.4
+lz4==4.4.5
